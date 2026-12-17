@@ -2,6 +2,19 @@
 
 Guidance for AI coding agents working in this repository.
 
+## This fork (read first)
+
+- This is a white-labeled Easy!Appointments used as the booking app for a tattoo shop.
+- Branding work lives on the `branding` branch, cut from upstream release tag `1.6.1`. Remotes: `origin` is the
+  fork (sweeneytech914/easyappointments), `upstream` is alextselegidis/easyappointments.
+- It is hosted on Bluehost shared hosting. Assume no shell access, no Docker, no Node/npm and no Composer on the
+  server: run builds locally and deploy the built files (including committed `*.min.js` / `*.min.css`).
+  Don't add anything that needs background daemons, custom server config or extra PHP extensions.
+- Keep core file edits to a minimum so upstream updates merge cleanly. Prefer config, settings, language strings,
+  assets and new files over changing existing PHP, JS or views. Never edit `system/`.
+- Log every changed or added file in `BRANDING.md` (path plus a one-line reason). This applies to all changes,
+  not just visual ones. Record fork changes there, not in `CHANGELOG.md`.
+
 ## Project
 
 Easy!Appointments is an open source web scheduler (PHP 8.2+, GPL-3.0). It runs on a vendored, patched
